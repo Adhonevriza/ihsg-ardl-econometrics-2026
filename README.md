@@ -52,9 +52,11 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 
 ## Repository Structure
 
+```
 ├── report/     # Final project report (PDF)
 ├── slides/     # Presentation deck (PDF)
 └── scripts/    # R analysis script
+```
 
 ## Data Availability
 
