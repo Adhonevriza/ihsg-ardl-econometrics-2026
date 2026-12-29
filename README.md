@@ -60,5 +60,13 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 
 ## Team — Kelompok 2
 
-- **Evriza Ramadhan Maulana** — R Data Analysis, Results & Discussion, Slide Layout
-- *(Tambahkan nama 7 anggota kelompok lainnya & peran masing-masing)*
+| Member | Responsibilities |
+| --- | --- |
+| **Evriza Ramadhan Maulana** | R data analysis, results & discussion, slide layout |
+| **Danty Nuniez Zathalini** | R data analysis, introduction, conclusion & policy implementation |
+| **Khairani Nur Ichlasia C. A.** | Research methodology (research design, model definition, data analysis methods) |
+| **Safira Aulia Rohma** | Research methodology (data, hypotheses), results & discussion (descriptive statistics, cointegration, long-run & short-run dynamics) |
+| **Nazhira Alifa Prasetya** | Results & discussion (classical assumption tests, IHSG prediction) |
+| **Sandrina Putri Ashiilah** | Topic ideation, R data analysis, results & discussion (descriptive statistics) |
+| **Stanislaus Wisnu Putra Y.** | Introduction & literature review |
+| **Milla Adeliya** | Topic ideation, executive summary, results & discussion (IHSG prediction) |
