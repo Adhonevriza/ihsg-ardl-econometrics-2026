@@ -52,11 +52,13 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 
 ## Repository Structure
 
-```text
 ├── report/     # Final project report (PDF)
 ├── slides/     # Presentation deck (PDF)
-├── scripts/    # R analysis script
-```
+└── scripts/    # R analysis script
+
+## Data Availability
+
+Raw datasets are intentionally excluded from this repository to respect third-party redistribution terms. To reproduce the analysis, monthly series (`January 2020 – February 2026`, `n = 74`) can be retrieved directly from their original sources: **BPS**, **Kemendag**, **Investing.com**, and **EXCHANGE-RATES.org** (see the *Variables* table above).
 
 ## Team — Kelompok 2
 
