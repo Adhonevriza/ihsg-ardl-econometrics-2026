@@ -55,7 +55,6 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 ├── report/     # Final project report (PDF)
 ├── slides/     # Presentation deck (PDF)
 ├── scripts/    # R analysis script
-└── data/       # Processed monthly dataset
 ```
 
 ## Team — Kelompok 2
