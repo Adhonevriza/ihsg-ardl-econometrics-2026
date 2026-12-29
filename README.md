@@ -12,15 +12,15 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 
 ## Variables (Log-Transformed)
 
-| Variable | Description | Order of Integration (PP Test) |
-| --- | --- | --- |
-| `ln_IHSG` | Indonesia Composite Stock Price Index (dependent) | I(1) |
-| `ln_Suku_Bunga` | Interest rate | I(1) |
-| `ln_Kurs` | Exchange rate | I(0) |
-| `ln_M2` | Broad money supply (M2) | I(1) |
-| `ln_Inflasi` | Inflation | I(1) |
-| `ln_DJIA` | Dow Jones Industrial Average | I(1) |
-| `ln_Emas` | Gold price | I(1) |
+| Variable | Description | Source | Order of Integration (PP Test) |
+| --- | --- | --- | --- |
+| `ln_IHSG` | Indonesia Composite Stock Price Index (index) | BPS | I(1) |
+| `ln_Suku_Bunga` | Bank Indonesia benchmark interest rate (%) | BPS | I(1) |
+| `ln_Kurs` | USD/IDR exchange rate (Rp/USD) | Kemendag | I(0) |
+| `ln_M2` | Broad money supply M2 (billion Rp) | BPS | I(1) |
+| `ln_Inflasi` | Monthly national inflation (%) | BPS | I(1) |
+| `ln_DJIA` | Dow Jones Industrial Average (index) | Investing.com | I(1) |
+| `ln_Emas` | Gold price (Rp/gram) | EXCHANGE-RATES.org | I(1) |
 
 ## Selected Model & Key Results
 
@@ -34,14 +34,15 @@ This project analyzes the short-run dynamics and long-run equilibrium relationsh
 - **Normality (Jarque–Bera):** `X² = 2.0669`, `p = 0.3558` (normally distributed residuals)
 
 ### Long-Run Multipliers
+
 | Variable | Coefficient | p-value | Significance (5%) |
 | --- | ---: | ---: | --- |
 | `ln_Kurs` | -1.0065 | 0.0035 | Significant |
 | `ln_Inflasi` | +0.1272 | 0.0000 | Significant |
 | `ln_DJIA` | +0.9408 | 0.0003 | Significant |
-| `ln_Suku_Bunga` | -0.0583 | — | Not significant |
-| `ln_M2` | +0.2098 | — | Not significant |
-| `ln_Emas` | -0.0751 | — | Not significant |
+| `ln_Suku_Bunga` | -0.0583 | 0.2779 | Not significant |
+| `ln_M2` | +0.2098 | 0.5502 | Not significant |
+| `ln_Emas` | -0.0751 | 0.1879 | Not significant |
 
 ### Short-Run ECM (Case 3)
 - **Error Correction Term (`ECT`):** `-0.5599` (`p < 2e-16`) — approximately `55.99%` of disequilibrium adjusts back toward the long-run equilibrium each month.
